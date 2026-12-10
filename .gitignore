@@ -1,0 +1,60 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Testing
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+allure-results/
+allure-report/
+test-results/
+playwright-report/
+
+# Static analysis
+.mypy_cache/
+.ruff_cache/
+
+# Logs and reports
+logs/*
+reports/*
+!logs/.gitkeep
+!reports/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Frontend
+node_modules/
+frontend/dist/
+.angular/
+
+# Data
+data/raw/*
+data/processed/*
+data/synthetic/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/synthetic/.gitkeep
+
+# Local database
+*.db
+*.sqlite3
