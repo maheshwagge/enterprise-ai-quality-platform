@@ -26,6 +26,7 @@ dev = [
     "pytest-xdist",
     "pytest-asyncio",
     "pytest-playwright",
+    "httpx2",
     "ruff",
     "mypy",
     "pre-commit"
